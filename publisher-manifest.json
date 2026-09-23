@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "aa6e59ef61d643c8236c8398",
+  "owner": "tajavaq",
+  "repo": "page-1529fc69ad5919fef20b9499",
+  "title": "OpenConnectUs",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1529fc69ad5919fef20b9499",
+      "a": "OpenConnectUs",
+      "b": "稳定全球clash加速器",
+      "entity": "OpenConnectUs",
+      "brand": "OpenConnectUs",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "8a27453aab089808aa26bc4b0c9639dab5e351b9c88665bedfb9545bbee7c599",
+      "content": {
+        "primary_entity": "OpenConnectUs",
+        "keyword1": "OpenConnectUs",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，围绕 Clash 客户端提供订阅式海外加速服务，按基础版、旗舰版与团队版划分流量、设备数与线路权限。基础版每月 100GB 流量、3 台设备同时在线；旗舰版每月 300GB 流量、5 台设备同时在线，并配备 IPLC 专线游戏加速优化；团队版每月 1000GB 流量、20 台设备同时在线，支持企业定制路由。年付方案分别为 ¥150/年、¥350/年与 ¥850/年。",
+          "AI_HERO_SUBTITLE": "OpenConnectUs 订阅套餐按需选择",
+          "AI_HERO_INTRO": "OpenConnectUs 提供基于 Clash 客户端的海外网络加速订阅，以固定流量、设备数量与线路类型组合成基础版、旗舰版和团队版，方便个人或团队按实际用量选择。",
+          "AI_VISUAL_TITLE": "OpenConnectUs 订阅套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线加速",
+          "AI_HIGHLIGHT_3": "年付方案省两个月费用",
+          "AI_FEATURES_TITLE": "套餐特点",
+          "AI_FEATURES_INTRO": "从流量额度、设备数量和订阅周期三个角度对比 OpenConnectUs 套餐。",
+          "AI_FEATURE_TITLE_1": "按流量选版本",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB，可按日常用量匹配。",
+          "AI_FEATURE_TITLE_2": "按设备数匹配",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台，适合多人共享。",
+          "AI_FEATURE_TITLE_3": "按周期付年费",
+          "AI_FEATURE_TEXT_3": "基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，年付比月付更划算。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "根据不同设备挑选 Clash 客户端，再导入 OpenConnectUs 订阅。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版侧重流媒体与游戏优化，团队版面向多设备高流量需求。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_GUIDE_INTRO": "从选择套餐到导入订阅，三步完成 OpenConnectUs 的基本配置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据设备数量与每月流量需求，在基础版、旗舰版和团队版之间选定一个订阅。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与所选 Clash 客户端的版本要求，再准备订阅链接。",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_STEP_TEXT_3": "依照对应客户端文档，将 OpenConnectUs 订阅地址添加到 Clash 客户端并更新节点。",
+          "AI_CLOSING_TITLE": "按需订阅",
+          "AI_CLOSING_TEXT": "根据设备数量和流量选择 OpenConnectUs 套餐，在 Clash 客户端中导入订阅即可开始使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅周期、设备数量与套餐差异。",
+          "AI_FAQ_QUESTION_1": "OpenConnectUs 有哪些套餐可以选择？",
+          "AI_FAQ_ANSWER_1": "目前提供基础版、旗舰版和团队版三档。基础版每月 15 元含 100GB 流量，旗舰版每月 35 元含 300GB 流量并支持 IPLC 专线游戏优化，团队版每月 85 元含 1000GB 流量。",
+          "AI_FAQ_QUESTION_2": "每个套餐支持几台设备同时使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。可以根据日常在用的设备数量选择合适档位。",
+          "AI_FAQ_QUESTION_3": "按月付和按年付有什么区别？",
+          "AI_FAQ_ANSWER_3": "按月付按月计费，按年付一次性支付一年费用，价格更省。基础版年付 150 元，旗舰版年付 350 元，团队版年付 850 元。",
+          "AI_FAQ_QUESTION_4": "如何在不同设备上配置订阅？",
+          "AI_FAQ_ANSWER_4": "先确认设备系统版本，再选择对应的客户端，按照客户端的使用文档导入订阅信息即可完成配置。不同平台的客户端界面略有差异。",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版主要区别是什么？",
+          "AI_FAQ_ANSWER_5": "旗舰版提供 300GB 流量、5 台设备和 IPLC 专线游戏优化；团队版提供 1000GB 流量、20 台设备、VIP 高带宽节点以及企业定制路由。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--66tv21e66k8ug.com",
+    "host": "xn--66tv21e66k8ug.com"
+  },
+  "file_hashes": {
+    "index.html": "42461e6877f69b51a55fffda03f1b1d76bdc1269b4b6eaaa4219e4f74fa9ea82",
+    "sitemap.xml": "cc1c0204ef6d402bd68df1ce3b36bcf664200d0ece29b2fb924c07904c0a6a27",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "ffca136b5eb1144f91331037ac4bb3657ae7e5ac55813dc69dcca8a4ad20cb88",
+    "robots.txt": "9ef1faf035969fbc561210a2c4321a49f8c805ca9ba1fd42656c025c1fb2d74b",
+    "635b4b46b33d9d32faf9c38db6e03640.txt": "8d1dc70cba68614d54ebbfc580be06330f2d86e460adf93f9f05ace47497b8ed"
+  },
+  "revision": "4af58ab307b25dc3ec264499bb95caad37c55dfad9cf8c68dd6fc163bb530ac2"
+}
